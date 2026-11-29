@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Mullion</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sun, 29 Nov 2026 21:33:54 +0000</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://lpt-studio.co.uk/mullion/Mullion-1.0.zip" length="5025198" type="application/octet-stream" sparkle:edSignature="cjb9LGNg2gH5rXaa1/N5Ln4wcUl77wPWg+RMAgmGz8FH8ulYrkaEEFDUjKch8mTKVh8L+hdaetHOuLkHEn+TCw=="/>
+        </item>
+    </channel>
+</rss>
