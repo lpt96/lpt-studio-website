@@ -3,6 +3,18 @@
     <channel>
         <title>Mullion</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Sat, 05 Dec 2026 16:35:05 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://lpt-studio.co.uk/mullion/Mullion-1.0.1.html</sparkle:releaseNotesLink>
+            <enclosure url="https://lpt-studio.co.uk/mullion/Mullion-1.0.1.zip" length="5145923" type="application/octet-stream" sparkle:edSignature="bg/UL/6NWLKpWLk52T2zR5nUXRMUjixYfmSrY/ld8mgGA3RQvh79w9k+QT8ueEpLMsVJMmADvXI6lhVK9I1iBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://lpt-studio.co.uk/mullion/Mullion3-2.delta" sparkle:deltaFrom="2" length="402998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2Q6oamEIWslOmd8uQN+HQ11IyHSMnchQ9yb+pdmJW4M+RwolmLJ5/zpv0hPjO7PBe3dOGYpw+DXmE336jJLJDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Sun, 29 Nov 2026 21:33:54 +0000</pubDate>
             <sparkle:version>2</sparkle:version>
