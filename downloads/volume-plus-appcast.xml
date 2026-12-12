@@ -9,29 +9,26 @@
     <description>Volume+ updates</description>
     <language>en</language>
     <item>
-      <title>Volume+ 2.0</title>
-      <pubDate>Thu, 22 Oct 2026 19:00:00 +0100</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <title>Volume+ 2.1</title>
+      <pubDate>Sat, 12 Dec 2026 18:30:00 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <link>https://lpt-studio.co.uk/downloads/volume-plus.html</link>
       <description><![CDATA[
-        <h2>Volume+ 2.0</h2>
+        <h2>Volume+ 2.1</h2>
         <ul>
-          <li>Per-app output devices</li>
-          <li>Bass, treble and voice controls for each app</li>
-          <li>Presets and keyboard shortcuts</li>
-          <li>Optional auto-lowering of other apps during calls</li>
-          <li>Pinned apps drawer and drag to reorder</li>
-          <li>Device nicknames and Open at login</li>
-          <li>Liquid Glass design on macOS Tahoe</li>
-          <li>Lots of fixes</li>
+          <li>New on-screen volume indicator for the volume keys</li>
+          <li>Choose the indicator's look: Match macOS, Clear or Tinted</li>
+          <li>Fixed crackly, metallic sound when another app uses the mic</li>
+          <li>Audio permission prompt only appears once</li>
+          <li>Only one copy of Volume+ runs at a time</li>
         </ul>
       ]]></description>
       <enclosure
-        url="https://lpt-studio.co.uk/downloads/files/VolumePlus-2.0.dmg"
-        sparkle:edSignature="IRzoIIJgGxsgvyERnCWQYjLprlUkd/HaHD6Uo6/DVeNiE8NMXyMhPeLKVJfP7YJL2FOYZBiui6uKzzXaDPYKCw=="
-        length="7497810"
+        url="https://lpt-studio.co.uk/downloads/files/VolumePlus-2.1.dmg"
+        sparkle:edSignature="sqjXljzq3u7sKNrOJA9OGqIKSNJrJYrCNAgOXzTxgfLoBN40XnKADbV/JFGzKFKpfs6R4o3nVB7mBfVYAmKPBQ=="
+        length="7558063"
         type="application/octet-stream" />
     </item>
   </channel>
